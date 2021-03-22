@@ -1,5 +1,3 @@
-# Update Guide
-
 Updating vane works as follows:
 
 1. Delete current vane jars from `plugins/`
