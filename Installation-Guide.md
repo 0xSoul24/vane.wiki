@@ -19,7 +19,7 @@ Before you proceed, make sure your server meets all requirements:
 
 ### 2. Download
 
-Start by downloading `all-papermc.zip` from [GitHub Releases](https://github.com/oddlama/vane/releases/latest). This archive will
+Start by downloading `all-plugins.zip` from [GitHub Releases](https://github.com/oddlama/vane/releases/latest). This archive will
 contain all the required `vane-*.jar` files so you don't have to download them individually.
 
 ----
