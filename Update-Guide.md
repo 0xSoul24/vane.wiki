@@ -8,6 +8,8 @@ Updating vane works as follows:
 Start the server and see if any configuration updates have to be done.
 If so, you will receive an error message like the following and the server will shut down again:
 
+![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/config_update_errors.png)
+
 ### Updating config files
 
 If you are sure that you haven't edited the config file previously, you can simply delete both the old and the new file,
