@@ -1,5 +1,3 @@
-# Installation Guide
-
 In the following, we will explore step by step how to properly install vane on your minecraft server.
 This section will cover the minecraft plugins and not the proxy plugin `vane-waterfall.jar`.
 You most likely won't need a proxy except when you want advanced features like:
@@ -45,7 +43,9 @@ For an better overview, have a look at the repository's [`README.md`](https://gi
 * vane-regions (provides region system, requires portals to be installed, provides region system)
 * vane-trifles (requires enchantments to be installed, )
 
-Copy all the `.jar` files you want to use into your `plugins/` folder.
+Copy all the `.jar` files you want to use into your `plugins/` folder:
+
+![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/ls_plugins.png)
 
 Beware to only use `vane-permissions`, if you don't want to use
 any other permission management system on your server. If it is installed, it will take away all permissions from players except the necessary ones so you as an administrator know exactly what is allowed and what isn't. No insane defaults anymore. Therefore, vane-permissions _will_ interfere with other permission plugins, and may even require you to add certain permissions manually. This will be explained in detail later.
@@ -58,6 +58,8 @@ Now we will start the server once to generate all config files and to generate t
 After starting your server, execute `vane generate_resource_pack`. After a success message is displayed,
 you may stop the server and continue with the next section.
 
+![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/generate_resource_pack.png)
+
 ----
 
 ### 6. Adjust settings and distribute resource pack
@@ -65,10 +67,11 @@ you may stop the server and continue with the next section.
 You may now edit all `vane-*/config.yml` files to your preference. Also be sure to **NEVER delete the `storage.json` files**, unless you want to wipe your server. They contain dynamic plugin state such as portal locations, region settings, spawn location, user permissions, and a lot more. Have a look inside, if you are in doubt.
 
 The generated resource pack from the last step will now be in the main folder of your server, where you will
-also find your `paper.jar` and your `plugins/` folder. The generated resource pack will contain translated
-messages for all plugin messages and may also include some icons for the few custom items (if you use `vane-trifles` or `vane-enchantments` for example).
+also find your `paper.jar` and your `plugins/` folder.
 
-Therefore it is absolutely necessary for you and your players to use this resource-pack **additionally** to whatever you
+![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/ls_resource_pack.png)
+
+It contains translated messages for all plugin messages and may also include some icons for the few custom items (if you use `vane-trifles` or `vane-enchantments` for example). Therefore, it is absolutely necessary for you and your players to use this resource-pack **additionally** to whatever you
 are using normally. It will not affect anything else in the game, just things provided by vane.
 
 You generally have two options going forward. Either you manually give the resource pack to all your players, or you host it somewhere
