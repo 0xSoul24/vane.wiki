@@ -88,7 +88,7 @@ and let minecraft download it automatically when joining your server.
     enabled: false     # <---- Set to false HERE
   ```
 
- `resource_pack:.enabled` skip to the next section now, otherwise continue with the appropriate subsection.
+  You can skip to the next section now.
 
 * **6.B. Host it using Google Drive, Dropbox or a similar service**
 
