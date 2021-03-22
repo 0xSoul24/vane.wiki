@@ -7,7 +7,7 @@ You most likely won't need a proxy except when you want advanced features like:
 * Automatically starting the server when a player want's to join
 * Multiple distinct player accounts with only one Mojang account. (e.g. to set one as a spectator)
 
-If you also want these features, first follow this installation guide, and then follow []().
+If you also want these features, first follow this installation guide, and then follow [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)).
 
 ----
 
@@ -174,4 +174,4 @@ admin:
 ### 8. Done
 
 Congratulations, you have successfully installed vane. If you also want the advanced features like automatically starting the server or
-account multiplexing, please continue with [](). Otherwise, enjoy playing!
+account multiplexing, please continue with [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)). Otherwise, enjoy playing!
