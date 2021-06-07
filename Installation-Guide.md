@@ -145,7 +145,9 @@ perm add pepe_the_player admin        # (Full permissions, may execute any vane 
 ```
 
 If you have other plugins installed, you will need to add the required permissions to your `user` group. This
-is best done by simply editing `vane-permissions/config.yml`.
+is best done by simply editing `vane-permissions/config.yml`. This is also true for the vanilla commands like `/tp`,
+even when your player is OP! A list of the default permissions can be found [here](https://bukkit.fandom.com/wiki/CraftBukkit_Commands),
+or by executing `perm list permissions`.
 
 #### 7.B. Other permission management system / Default bukkit permissions
 
