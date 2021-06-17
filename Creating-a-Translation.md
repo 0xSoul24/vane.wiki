@@ -1,7 +1,7 @@
 This is a step-by-step guide which will help you to create your own translation of vane.
 We value all efforts going into translation of this plugin into more languages, and would highly appreciate a pull request if you like to share your work!
 
-## 1. Developing a new translation
+## 1. Creating a Translation
 
 1. Have a server ready with all vane plugins, so you can generate a resource pack to when you want to test your translation.
    The server should have been started at least once, so all the configuration files were created. Each module save's it's language files under `plugins/vane-<something>/`.
