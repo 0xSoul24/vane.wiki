@@ -3,6 +3,10 @@ We value all efforts going into translation of this plugin into more languages, 
 
 ## 1. Creating a Translation
 
+To prevent having to compile the plugin each time a change is made, we will develop the new translation
+by creating it in the configuration folder on server running vane. It might be convenient if the server is
+a local test server that doesn't has resource pack distribution configured. This makes the testing procedure easier.
+
 1. Have a server ready with all vane plugins, so you can generate a resource pack to when you want to test your translation.
    The server should have been started at least once, so all the configuration files were created. Each module save's it's language files under `plugins/vane-<something>/`.
 2. In each of these folders, you need to copy `lang-en.yml` to `lang-xx.yml`, where `xx` should be the language code of your desired language.
