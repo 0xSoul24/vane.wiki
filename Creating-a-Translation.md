@@ -8,7 +8,7 @@ by creating it in the configuration folder on server running vane. It might be c
 a local test server that doesn't has resource pack distribution configured. This makes the testing procedure easier.
 
 1. Have a server ready with all vane plugins, so you can generate a resource pack to when you want to test your translation.
-   The server should have been started at least once, so all the configuration files were created. Each module save's it's language files under `plugins/vane-<something>/`.
+   The server should have been started at least once, so all the configuration files were created. Each module saves it's language files under `plugins/vane-<something>/`.
 2. In each of these folders, you need to copy `lang-en.yml` to `lang-xx.yml`, where `xx` should be the language code of your desired language.
   This code is never used semantically, so if you are writing e.g. a french-canadian translation, you may choose `lang-fr-ca.yml` to not clash with the default french version.
 3. Replace the country code `en_us` at the top of the file with the corresponding [locale code from here](https://minecraft.fandom.com/wiki/Language) (e.g. `fr_fr` for french). This is important, as it decides which language of Minecraft it corresponds to, and this is the language the user has to select in Minecraft to use your translation.
