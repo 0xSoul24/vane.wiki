@@ -6,5 +6,5 @@
 
 ###### TRANSLATION
 
-[Create Translation](https://github.com/oddlama/vane/wiki/Creating-a-Translation)  
+[Create a Translation](https://github.com/oddlama/vane/wiki/Creating-a-Translation)  
 [Language File Structure](https://github.com/oddlama/vane/wiki/Language-file-structure)  
