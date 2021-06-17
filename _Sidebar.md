@@ -1,10 +1,10 @@
-**INSTALLATION**
+###### INSTALLATION & UPDATING
 
 [Server Installation](https://github.com/oddlama/vane/wiki/Installation-Guide)  
-[Proxy Installation](https://github.com/oddlama/vane/wiki/Installation-Guide)  
-[Updating](https://github.com/oddlama/vane/wiki/Installation-Guide)  
+[Proxy Installation](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy))  
+[Updating](https://github.com/oddlama/vane/wiki/Update-Guide)  
 
-**TRANSLATION**
+###### TRANSLATION
 
-[Creating a Translation](https://github.com/oddlama/vane/wiki/Installation-Guide)  
-[Language file structure](https://github.com/oddlama/vane/wiki/Installation-Guide)  
+[Create Translation](https://github.com/oddlama/vane/wiki/Developing-a-translation)  
+[Language File Structure](https://github.com/oddlama/vane/wiki/Language-file-structure)  
