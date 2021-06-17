@@ -8,7 +8,7 @@ We value all efforts going into translation of this plugin into more languages, 
 2. In each of these folders, you need to copy `lang-en.yml` to `lang-xx.yml`, where `xx` should be the language code of your desired language.
   This code is never used semantically, so if you are writing e.g. a french-canadian translation, you may choose `lang-fr-ca.yml` to not clash with the default french version.
 3. Replace the country code `en_us` at the top of the file with the corresponding [locale code from here](https://minecraft.fandom.com/wiki/Language) (e.g. `fr_fr` for french). This is important, as it decides which language of Minecraft it corresponds to, and this is the language the user has to select in Minecraft to use your translation.
-4. Translate all messages in the file, and be sure to inform yourself about the [language file structure]() before.
+4. Translate all messages in the file, and be sure to inform yourself about the [language file structure](https://github.com/oddlama/vane/wiki/Language-file-structure) before.
 
 Depending on the target language, [DeepL](https://deepl.com/translate) can really help in doing most of the heavy lifting. You then mostly have to fix the grammar or some weird word choices if you did use it.
 
