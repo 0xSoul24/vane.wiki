@@ -77,7 +77,7 @@ are using normally. It will not affect anything else in the game, just things pr
 You generally have two options going forward. Either you manually give the resource pack to all your players, or you host it somewhere
 and let minecraft download it automatically when joining your server.
 
-* **6.A. Distribute manually
+* **6.A. Distribute manually**
 
   Disable the resource pack distribution in `vane-core/config.yml`. The relevant configuration is called:
 
