@@ -3,7 +3,7 @@
 - [Q: Can I also use Spigot or do I need PaperMC?](#q-can-i-also-use-spigot-or-do-i-need-papermc)
 - [Q: Do I need a proxy? (BungeeCord / Waterfall)](#q-do-i-need-a-proxy-bungeecord--waterfall)
 - [Q: Can I run vane alongside other plugins?](#q-can-i-run-vane-alongside-other-plugins)
-- [Q: Is an SQL database required? (like MySQL, PostgreSQL, ...)](#q-is-an-sql-database-required-like-mysql-postgresql)
+- [Q: Is an SQL database required? (like MySQL, PostgreSQL, ...)](#q-is-an-sql-database-required-like-mysql-postgresql-)
 - [Q: Minecraft's default commands like /tp don't work even when players are OP](#q-minecrafts-default-commands-like-tp-dont-work-even-when-players-are-op)
 - [Q: Players can't build when they are not in the admin group](#q-players-cant-build-when-they-are-not-in-the-admin-group)
 - [Q: How can I verify that the release files I downloaded are authentic and haven't been tampered with?](#q-how-can-i-verify-that-the-release-files-i-downloaded-are-authentic-and-havent-been-tampered-with)
