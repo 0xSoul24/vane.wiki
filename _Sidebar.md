@@ -1,3 +1,7 @@
+###### GENERAL
+
+[FAQ](https://github.com/oddlama/vane/wiki/FAQ)  
+
 ###### INSTALLATION & UPDATING
 
 [Server Installation](https://github.com/oddlama/vane/wiki/Installation-Guide)  
