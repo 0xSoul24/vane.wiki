@@ -60,6 +60,8 @@ you may stop the server and continue with the next section.
 
 ![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/generate_resource_pack.png)
 
+**CAREFUL:** Being OP is not enough to execute `/vane generate_resource_pack` in-game, you would need either the `vane.core.commands.vane` or the `vane.*.commands.*` permission. At this stage it is probably fastest to just use the server console.
+
 ----
 
 ### 6. Adjust settings and distribute resource pack
