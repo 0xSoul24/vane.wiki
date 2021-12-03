@@ -100,7 +100,7 @@ and let minecraft download it automatically when joining your server.
 
   Copy the `vane-resource-pack.zip` to a publicly accessible location on your webserver. As of version 1.16, minecraft has problems with https links, so make sure it is also accessible over http for the time being. Going forward you will need:
   * The link to your resource pack (e.g. `http://example.com/vane-resource-pack.zip`)
-  * The sha-1 sum of the zip file (On Linux, execute: `sha1sum vane-resource-pack.zip`)
+  * The sha-1 sum of the zip file (On Linux, execute: `sha1sum vane-resource-pack.zip`, on Windows use `CertUtil -hashfile "C:\Users\path\to\vane-resource-pack.zip" SHA1` in the cmd)
 
 
 Continue by editing `vane-core/config.yml`. We will now enable the built-in resource-pack distributor. The advantage of using
