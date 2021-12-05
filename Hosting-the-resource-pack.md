@@ -29,7 +29,7 @@ are using normally. It will not affect anything else in the game, just things pr
 You generally have two options going forward. Either you manually give the resource pack to all your players, or you host it somewhere
 and let minecraft download it automatically when joining your server.
 
-* **6.A. Distribute manually**
+* **2.A. Distribute manually**
 
   Disable the resource pack distribution in `vane-core/config.yml`. The relevant configuration is called:
 
@@ -42,11 +42,11 @@ and let minecraft download it automatically when joining your server.
 
   You can skip to the next section now.
 
-* **6.B. Host it using Google Drive, Dropbox or a similar service**
+* **2.B. Host it using Google Drive, Dropbox or a similar service**
 
   Please follow this tutorial ([Adding a Resource Pack to a Minecraft Server](https://nodecraft.com/support/games/minecraft/adding-a-resource-pack-to-a-minecraft-server)), until you have a shared link and a sha-1 sum, but **DO NOT** edit your `server.properties`. Instead follow the instructions below after the subsections.
 
-* **6.C. Host it using your own webserver**
+* **2.C. Host it using your own webserver**
 
   Copy the `vane-resource-pack.zip` to a publicly accessible location on your webserver. As of version 1.16, minecraft has problems with https links, so make sure it is also accessible over http for the time being. Going forward you will need:
   * The link to your resource pack (e.g. `http://example.com/vane-resource-pack.zip`)
