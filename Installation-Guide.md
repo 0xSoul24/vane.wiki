@@ -12,7 +12,6 @@ If you do want these additional features, first follow this installation guide, 
 ### 1. Requirements
 
 Before you proceed, make sure your server meets all requirements:
-* Make sure your server runs Java 11 or higher (check with `java --version`). This plugin will not work without it.
 * Install the latest version of ProtocolLib ([download here](https://github.com/dmulloy2/ProtocolLib/releases/latest)). Just drop the jar file in your `plugins/` folder.
 
 ----
