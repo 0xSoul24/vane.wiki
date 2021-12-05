@@ -5,7 +5,7 @@ You most likely won't need a proxy except when you want advanced features like:
 * Automatically starting the server when a player want's to join
 * Multiple distinct player accounts with only one Mojang account. (e.g. to set one as a spectator)
 
-If you also want these features, first follow this installation guide, and then follow [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)).
+If you do want these additional features, first follow this installation guide, and then follow [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)).
 
 ----
 
