@@ -1,6 +1,4 @@
-
-
-----
+**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. If you use a third-party permissions plugin, be sure not to use vane-permissions and to give the relevant permissions to your players as described below. Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself.
 
 ### 1. Requirements
 
@@ -94,12 +92,4 @@ admin:
 ### 4. Done
 
 Congratulations, you have successfully installed vane. If you also want the advanced features like automatically starting the server or
-account multiplexing, please continue with [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)). Otherwise, enjoy playing!
-
-There still is the proxy plugin `vane-waterfall.jar` which provides additional features. Although it requires you to setup a proxy server.
-It can do the following:
-
-* Automatically starting the server when a player want's to join
-* Multiple distinct player accounts with only one Mojang account. (e.g. to set one as a spectator)
-
-If you do want these additional features, you can proceed following the [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)).
+account multiplexing, please continue with [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)). Otherwise, have fun playing!
