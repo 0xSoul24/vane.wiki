@@ -18,7 +18,3 @@ both files in an editor of your choice, and copy your changes from the old `conf
 `config.yml.new`. When you are done, save the file and replace the old `config.yml` with the new `config.yml.new`.
 
 If you have resolved all issues, start your server again.
-
-### Regenerate the resource pack
-
-After updates you should regenerate the resource pack as shown in the [Installation Guide](https://github.com/oddlama/vane/wiki/Installation-Guide). Distribute the new pack to your players or if you use the distribution mechanism, you need to update it wherever you host it. In this case you will also have to set the new SHA-1 sum in `vane-core/config.yml` and you might need to replace the link if you got a new one (e.g. if you used Google Drive).
