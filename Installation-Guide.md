@@ -1,4 +1,4 @@
-**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. If you use a third-party permissions plugin, be sure not to use vane-permissions and to give the relevant permissions to your players as described below. Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself.
+**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. If you use a third-party permissions plugin, be sure not to use vane-permissions but remember to give the [relevant permissions](https://github.com/oddlama/vane/wiki/Installation-Guide#3-B-other-permission-management-system--default-bukkit-permissions) to your players as described below! Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself.
 
 ### 1. Requirements
 
@@ -31,10 +31,11 @@ a specific function, you can do so later in the `vane-whatever/config.yml` file.
 
 Beware to only use `vane-permissions`, if you don't want to use
 any other permission management system on your server.
-It is lightweight and can be (optionally) configured to be very pedantic,
-but isn't suited for large server hubs that for example need to
-retrieve permissions from a database. If you are making a server for a small group of people,
-it will be more than enough.
+If you chose not to use `vane-permissions`, you **NEED** another way to add the permissions to your players (see 3.B.).
+
+vane-permissions is lightweight and can be (optionally) configured to be very pedantic,
+but isn't suited for large server hubs that for example need to retrieve permissions from a database.
+If you are creating a server for a small group of people, vane-permissions will certainly suit your needs.
 
 ----
 
