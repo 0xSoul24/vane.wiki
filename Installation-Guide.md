@@ -1,4 +1,4 @@
-**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. If you use a third-party permissions plugin, be sure not to use vane-permissions but remember to give the [relevant permissions](https://github.com/oddlama/vane/wiki/Installation-Guide#3-B-other-permission-management-system--default-bukkit-permissions) to your players as described below! Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself.
+**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. If you use a third-party permissions plugin, be sure not to use vane-permissions but remember to give the [relevant permissions](https://github.com/oddlama/vane/wiki/Installation-Guide#3b-other-permission-management-system--default-bukkit-permissions) to your players as described below! Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself.
 
 ### 1. Requirements
 
