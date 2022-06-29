@@ -3,7 +3,7 @@
 ### 1. Requirements
 
 Before you proceed, make sure your server meets all requirements:
-* Install the latest version of ProtocolLib ([download here](https://github.com/dmulloy2/ProtocolLib/releases/latest)). Just drop the jar file in your `plugins/` folder.
+* Install the latest version of ProtocolLib ([download here](https://ci.dmulloy2.net/job/ProtocolLib/lastSuccessfulBuild/artifact/target/ProtocolLib.jar)). Just drop the jar file in your `plugins/` folder.
 
 ----
 
