@@ -79,4 +79,5 @@ permissions:
   default:
     - bungeecord.command.server
     - vane_waterfall.auth_multiplexer.1
+    - vane_proxy.start_server.*
 ```
