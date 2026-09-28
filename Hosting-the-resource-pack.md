@@ -8,7 +8,7 @@ We will start the server once to generate all config files and to generate the r
 After starting your server, execute `vane generate_resource_pack`. After a success message is displayed,
 you may stop the server and continue with the next section.
 
-![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/generate_resource_pack.png)
+![](https://raw.githubusercontent.com/0xSoul24/vane/Kotlin/docs/wiki/generate_resource_pack.png)
 
 **CAREFUL:** Being OP is not enough to execute `/vane generate_resource_pack` in-game, you would need either the `vane.core.commands.vane` or the `vane.*.commands.*` permission. At this stage it is probably fastest to just use the server console.
 
@@ -21,7 +21,7 @@ You may now edit all `vane-*/config.yml` files to your preference. Also be sure 
 The generated resource pack from the last step will now be in the main folder of your server, where you will
 also find your `paper.jar` and your `plugins/` folder.
 
-![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/ls_resource_pack.png)
+![](https://raw.githubusercontent.com/0xSoul24/vane/Kotlin/docs/wiki/ls_resource_pack.png)
 
 It contains translated messages for all plugin messages and may also include some icons for the few custom items (if you use `vane-trifles` or `vane-enchantments` for example). Therefore, it is absolutely necessary for you and your players to use this resource-pack **additionally** to whatever you
 are using normally. It will not affect anything else in the game, just things provided by vane.

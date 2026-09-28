@@ -1,4 +1,4 @@
-**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself. If you need permission management: Either install vane-permissions, or if you use a third-party permissions plugin be sure to give the [relevant permissions](https://github.com/oddlama/vane/wiki/Installation-Guide#3b-other-permission-management-system--default-bukkit-permissions) to your players as described below!
+**TL;DR:** Copy all of the jar files you like to use into your `plugins/` directory and restart your server. Vane will serve a server-resource pack, so if you are already using a pack, you will need to merge the two and serve it yourself. If you need permission management: Either install vane-permissions, or if you use a third-party permissions plugin be sure to give the [relevant permissions](https://github.com/0xSoul24/vane/wiki/Installation-Guide#3b-other-permission-management-system--default-bukkit-permissions) to your players as described below!
 
 ### 1. Requirements
 
@@ -9,14 +9,14 @@ Before you proceed, make sure your server meets all requirements:
 
 ### 2. Download & Extract
 
-Start by downloading `all-plugins.zip` from [GitHub Releases](https://github.com/oddlama/vane/releases/latest). This archive will
+Start by downloading `all-plugins.zip` from [GitHub Releases](https://github.com/0xSoul24/vane/releases/latest). This archive will
 contain all the required `vane-*.jar` files so you don't have to download them individually.
 Place the `.jar` inside the archive into your `plugins/` folder and delete the zip file.
 
-![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/ls_plugins.png)
+![](https://raw.githubusercontent.com/0xSoul24/vane/Kotlin/docs/wiki/ls_plugins.png)
 
 At this step, you may choose which of vane's modules you want to have installed.
-For an better overview, have a look at the repository's [`README.md`](https://github.com/oddlama/vane) and the linked overview page at the top of it. For the sake of simplicity, you can for just use all the plugins and disable what you don't want later by editing the corresponding `config.yml`. You can even disable a whole plugin just by doing this.
+For an better overview, have a look at the repository's [`README.md`](https://github.com/0xSoul24/vane) and the linked overview page at the top of it. For the sake of simplicity, you can for just use all the plugins and disable what you don't want later by editing the corresponding `config.yml`. You can even disable a whole plugin just by doing this.
 * vane-core (always needed)
 * vane-admin (chat message formatting, /setspawn, /spawn, automatic server stopping, mob griefing protections)
 * vane-bedtime (skip night when 50% of players are sleeping)
@@ -90,4 +90,4 @@ admin:
 ### 4. Done
 
 Congratulations, you have successfully installed vane. If you also want the advanced features like automatically starting the server or
-account multiplexing, please continue with [Installation Guide (proxy)](https://github.com/oddlama/vane/wiki/Installation-Guide-(proxy)). Otherwise, have fun playing!
+account multiplexing, please continue with [Installation Guide (proxy)](https://github.com/0xSoul24/vane/wiki/Installation-Guide-(proxy)). Otherwise, have fun playing!

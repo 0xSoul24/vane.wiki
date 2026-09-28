@@ -6,7 +6,7 @@ Updating vane works as follows:
 Start the server and see if any configuration updates have to be done.
 If so, you will receive an error message like the following and the server will shut down again:
 
-![](https://raw.githubusercontent.com/oddlama/vane/master/docs/wiki/config_update_errors.png)
+![](https://raw.githubusercontent.com/0xSoul24/vane/Kotlin/docs/wiki/config_update_errors.png)
 
 ### Updating config files
 
